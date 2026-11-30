@@ -5,15 +5,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 21 November 2026 - To: 28 November 2026
+From: 22 November 2026 - To: 29 November 2026
 
-Total Time: 97 hrs 53 mins
+Total Time: 73 hrs 53 mins
 
-Other             59 hrs 57 mins        ███████████████▒░░░░░░░░░   61.25 %
-Vue               13 hrs 19 mins        ███▒░░░░░░░░░░░░░░░░░░░░░   13.61 %
-Markdown          9 hrs 57 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.17 %
-TypeScript        5 hrs 47 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.91 %
-Java              2 hrs 58 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.04 %
+Other             42 hrs 35 mins        ██████████████▒░░░░░░░░░░   57.65 %
+Vue               12 hrs 14 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.57 %
+Markdown          8 hrs 3 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   10.92 %
+TypeScript        4 hrs 58 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.73 %
+Java              1 hr 58 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.68 %
 ```
 
 <!--END_SECTION:waka-->
